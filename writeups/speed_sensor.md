@@ -24,5 +24,5 @@ As always, even with personal projects, setting out scope and requirements are t
 
 The verification for this will be done against a .5m / .5m flat metal plate, in an outdoor setting with the object traveling straight towards the system.
 
-### Intial Trades
-With these basic requirements set forth, it is time to create the arcitecture for the system. 
+### Initial Trades
+With these basic requirements set forth, it is time to create the architecture for the system. 
