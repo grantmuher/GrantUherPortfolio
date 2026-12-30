@@ -236,13 +236,17 @@
 				border-radius: 8px;
 				border: 1px solid rgba(148, 163, 184, 0.2);
 			}
-			.writeup-table {
+			.writeup-table,
+			.writeup-main-article table {
 				width: 100%;
 				border-collapse: collapse;
 				font-size: 0.92em;
 				background: rgba(15, 23, 42, 0.8);
+				margin: 1.6em 0;
+				border: 1px solid rgba(148, 163, 184, 0.2);
 			}
-			.writeup-table th {
+			.writeup-table th,
+			.writeup-main-article th {
 				background: rgba(30, 41, 59, 0.95);
 				color: #f8fafc;
 				font-weight: 600;
@@ -250,12 +254,14 @@
 				padding: 0.85em 1em;
 				border-bottom: 2px solid rgba(56, 189, 248, 0.3);
 			}
-			.writeup-table td {
+			.writeup-table td,
+			.writeup-main-article td {
 				padding: 0.8em 1em;
 				border-bottom: 1px solid rgba(148, 163, 184, 0.12);
 				color: #cbd5e1;
 			}
-			.writeup-table tr:hover td {
+			.writeup-table tr:hover td,
+			.writeup-main-article tr:hover td {
 				background: rgba(56, 189, 248, 0.05);
 			}
 			.writeup-diagram-block {
@@ -350,7 +356,6 @@
 				<nav id="nav">
 					<ul>
 						<li><a href="index.html">Home</a></li>
-						<li><a href="index.html#about">About Me</a></li>
 						<li><a href="projects.html">Projects</a></li>
 						<li><a href="https://www.linkedin.com/in/grant-uher/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
 					</ul>
@@ -369,12 +374,12 @@
 							<a href="writeup.html?project=bspd" class="writeup-switch-tab" data-proj="bspd">BSPD</a>
 							<a href="writeup.html?project=digital" class="writeup-switch-tab" data-proj="digital">Digital Board</a>
 							<a href="writeup.html?project=relay" class="writeup-switch-tab" data-proj="relay">BSPD Relay</a>
+							<a href="writeup.html?project=speed_sensor" class="writeup-switch-tab" data-proj="speed_sensor">Speed Sensor</a>
 						</div>
 					</div>
 
 					<div id="hero-dynamic-content">
 						<div class="writeup-hero-badge-row" id="hero-badges">
-							<span class="project-card-badge badge-safety" id="hero-badge">Technical Writeup</span>
 							<span style="color: #64748b; font-size: 0.88em;" id="hero-date"><i class="icon solid fa-calendar-alt"></i> Markdown Source</span>
 						</div>
 						<h1 class="writeup-hero-title" id="hero-title">Loading Project Writeup...</h1>
@@ -541,10 +546,7 @@
 					bspd: {
 						title: "Brake System Plausibility Device (BSPD)",
 						subtitle: "Formula SAE Rule-Mandated Hard-Wired Analog Safety System",
-						badge: "Safety-Critical",
-						badgeClass: "badge-safety",
 						schematic: "assets/docs/bspd-schematic.pdf",
-						model3d: "projects.html#project-card-2",
 						topView: "assets/PCB3d_Models/BSPD_TopView.png",
 						date: "2024 - 2025",
 						tech: ["Altium Designer", "Discrete Analog", "Active Filtering", "555 Timer Latch", "Automotive Hall Effect"]
@@ -552,10 +554,7 @@
 					digital: {
 						title: "Digital Board — Data Acquisition & Telemetry",
 						subtitle: "High-speed STM32H5 MCU telemetry PCB with dual-band GNSS and 100-BaseTX Ethernet",
-						badge: "DAQ & High-Speed",
-						badgeClass: "badge-daq",
 						schematic: "assets/docs/digital-board-schematic.pdf",
-						model3d: "projects.html#project-card-1",
 						topView: "assets/PCB3d_Models/Digital_TopView.png",
 						date: "2024 - 2025",
 						tech: ["Altium Designer", "STM32H5 MCU", "100-BaseTX Ethernet", "Dual-Band GNSS", "CAN FD", "Controlled Impedance"]
@@ -563,13 +562,16 @@
 					relay: {
 						title: "BSPD Relay — Solid State Power Interfacing",
 						subtitle: "High-current bi-directional MOSFET Solid State Relay (SSR) for Formula SAE shutdown loops",
-						badge: "Power & SSR",
-						badgeClass: "badge-power",
 						schematic: "assets/docs/bspd-relay-schematic.pdf",
-						model3d: "projects.html#project-card-3",
 						topView: "assets/PCB3d_Models/Relay_Top.png",
-						date: "2024 - 2025",
+						date: "July 2026 - Oct 2026",
 						tech: ["Altium Designer", "7A Continuous Current", "Bi-Directional MOSFETs", "Solid State Relay", "Thermal Dissipation"]
+					},
+					speed_sensor: {
+						title: "5.8 GHz Patch Antenna",
+						subtitle: "Custom Doppler Effect Speed Sensor",
+						date: "Dec 2026 - Present",
+						tech: []
 					}
 				};
 
@@ -588,10 +590,7 @@
 
 						var title = meta.title || fallback.title || (project.toUpperCase() + ' Technical Writeup');
 						var subtitle = meta.subtitle || fallback.subtitle || 'Engineering documentation and hardware design notes.';
-						var badge = meta.badge || fallback.badge || 'Project Writeup';
-						var badgeClass = meta.badgeClass || fallback.badgeClass || 'badge-safety';
-						var schematic = meta.schematic || fallback.schematic;
-						var model3d = meta.model3d || fallback.model3d;
+						var schematic = (typeof meta.schematic === 'string' && meta.schematic.trim()) ? meta.schematic.trim() : fallback.schematic;
 						var date = meta.date || fallback.date || '2024 - 2025';
 						var tech = meta.tech || fallback.tech || [];
 
@@ -601,11 +600,6 @@
 						// Update Hero section
 						document.getElementById('hero-title').textContent = title;
 						document.getElementById('hero-subtitle').textContent = subtitle;
-						
-						var heroBadge = document.getElementById('hero-badge');
-						heroBadge.textContent = badge;
-						heroBadge.className = 'project-card-badge ' + badgeClass;
-
 						document.getElementById('hero-date').innerHTML = '<i class="icon solid fa-calendar-alt"></i> ' + date;
 
 						// Build Action buttons
@@ -619,14 +613,6 @@
 							schemBtn.className = 'writeup-action-link writeup-action-primary';
 							schemBtn.innerHTML = '<i class="icon solid fa-file-pdf"></i> View Schematic PDF';
 							actionsContainer.appendChild(schemBtn);
-						}
-
-						if (model3d) {
-							var modelBtn = document.createElement('a');
-							modelBtn.href = model3d;
-							modelBtn.className = 'writeup-action-link writeup-action-secondary';
-							modelBtn.innerHTML = '<i class="icon solid fa-cube"></i> Interactive 3D Model';
-							actionsContainer.appendChild(modelBtn);
 						}
 
 						var mdBtn = document.createElement('a');
@@ -698,6 +684,7 @@
 							'    <a href="writeup.html?project=bspd" class="writeup-action-link writeup-action-primary">View BSPD Writeup</a>',
 							'    <a href="writeup.html?project=digital" class="writeup-action-link writeup-action-secondary">View Digital Board Writeup</a>',
 							'    <a href="writeup.html?project=relay" class="writeup-action-link writeup-action-secondary">View BSPD Relay Writeup</a>',
+							'    <a href="writeup.html?project=speed_sensor" class="writeup-action-link writeup-action-secondary">View Speed Sensor Writeup</a>',
 							'    <a href="projects.html" class="writeup-action-link writeup-action-secondary">Back to Projects</a>',
 							'  </div>',
 							'</div>'

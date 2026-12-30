@@ -5,9 +5,8 @@ project: bspd
 badge: Safety Circuit
 badgeClass: badge-safety
 schematic: assets/docs/bspd-schematic.pdf
-model3d: projects.html#project-card-2
 topView: assets/PCB3d_Models/BSPD_TopView.png
-date: May 2026 - Present
+date: May 2026 - Oct 2026
 tech:
   - Altium Designer
   - Analog Design
