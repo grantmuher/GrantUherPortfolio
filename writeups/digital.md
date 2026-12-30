@@ -5,7 +5,6 @@ project: digital
 badge: DAQ & High-Speed
 badgeClass: badge-daq
 schematic: assets/docs/digital-board-schematic.pdf
-model3d: projects.html#project-card-1
 topView: assets/PCB3d_Models/Digital_TopView.png
 date: May 2026 - Present
 tech:

@@ -6,8 +6,6 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-		<!-- 3D WebGL GLB Model Viewer -->
-		<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
 	</head>
 	<body class="no-sidebar is-preload">
 		<div id="page-wrapper">
@@ -19,7 +17,6 @@
 						<nav id="nav">
 							<ul>
 								<li><a href="index.html">Home</a></li>
-								<li><a href="index.html#about">About Me</a></li>
 								<li class="active"><a href="projects.html">Projects</a></li>
 								<li><a href="https://www.linkedin.com/in/grant-uher/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
 							</ul>
@@ -49,40 +46,20 @@
 
 							<!-- Project 1: Digital Board -->
 							<div class="project-card" id="project-card-1">
-								<div class="project-card-media modal-trigger" data-modal="modal-3d-digital" title="Click to view interactive 3D model & renders">
+								<div class="project-card-media">
 									<span class="project-card-media-badge"><i class="icon solid fa-layer-group"></i> Top View</span>
 									<img src="assets/PCB3d_Models/Digital_TopView.png" alt="Digital Board Top View Render" />
-									<span class="project-card-media-overlay"><i class="icon solid fa-cube"></i> View 3D / CAD</span>
 								</div>
 								<div class="project-card-body">
 									<div class="project-card-top">
-										<div class="project-card-header">
-											<div class="project-card-icon" style="color: #38bdf8;">
-												<i class="icon solid fa-microchip"></i>
-											</div>
-											<span class="project-card-badge badge-daq">DAQ &amp; High-Speed</span>
-										</div>
 										<h3>Digital Board</h3>
 										<p class="project-card-desc">
 											Custom PCB for Mines Formula SAE's data acquisition system, featuring a dual-band GNSS module, 100-BaseTX Ethernet utilizing discrete termination, and a STM32H5 microcontroller for high-speed data processing and logging.
 										</p>
-										<div class="project-card-tech">
-											<span class="tech-badge">Altium Designer</span>
-											<span class="tech-badge">STM32H5</span>
-											<span class="tech-badge">100-BaseTX</span>
-											<span class="tech-badge">MDI / RMII</span>
-											<span class="tech-badge">Dual-Band L1/L5 GNSS</span>
-											<span class="tech-badge">Differential Routing</span>
-											<span class="tech-badge">Controlled Impedance</span>
-											<span class="tech-badge">Length Matching</span>
-										</div>
 									</div>
 									<div class="project-card-actions">
 										<button class="project-btn modal-trigger" data-modal="modal-schematic-digital" id="btn-schematic-digital">
 											<i class="icon solid fa-file-pdf"></i> Schematic
-										</button>
-										<button class="project-btn btn-3d modal-trigger" data-modal="modal-3d-digital" id="btn-3d-digital">
-											<i class="icon solid fa-cube"></i> 3D Board View
 										</button>
 										<a href="writeup.html?project=digital" class="project-btn secondary" id="btn-writeup-digital">
 											<i class="icon solid fa-book-open"></i> Writeup
@@ -93,38 +70,20 @@
 
 							<!-- Project 2: BSPD -->
 							<div class="project-card" id="project-card-2">
-								<div class="project-card-media modal-trigger" data-modal="modal-3d-bspd" title="Click to view interactive 3D model & renders">
+								<div class="project-card-media">
 									<span class="project-card-media-badge"><i class="icon solid fa-layer-group"></i> Top View</span>
 									<img src="assets/PCB3d_Models/BSPD_TopView.png" alt="BSPD Top View Render" />
-									<span class="project-card-media-overlay"><i class="icon solid fa-cube"></i> View 3D / CAD</span>
 								</div>
 								<div class="project-card-body">
 									<div class="project-card-top">
-										<div class="project-card-header">
-											<div class="project-card-icon" style="color: #fb7185;">
-												<i class="icon solid fa-shield-alt"></i>
-											</div>
-											<span class="project-card-badge badge-safety">Safety Circuit</span>
-										</div>
 										<h3>BSPD</h3>
 										<p class="project-card-desc">
 											The Brake System Plausibility Device (BSPD) is a custom PCB safety circuit using pure non-programmable analog comparators, binary counters, and decade counters to trigger a time-delayed emergency shutdown signal.
 										</p>
-										<div class="project-card-tech">
-											<span class="tech-badge">Altium Designer</span>
-											<span class="tech-badge">Analog Design</span>
-											<span class="tech-badge">Discrete Digital Logic</span>
-											<span class="tech-badge">LTSpice Simulation</span>
-											<span class="tech-badge">FSAE Rules Compliant</span>
-											<span class="tech-badge">Latching Shutdown</span>
-										</div>
 									</div>
 									<div class="project-card-actions">
 										<button class="project-btn modal-trigger" data-modal="modal-schematic-bspd" id="btn-schematic-bspd">
 											<i class="icon solid fa-file-pdf"></i> Schematic
-										</button>
-										<button class="project-btn btn-3d modal-trigger" data-modal="modal-3d-bspd" id="btn-3d-bspd">
-											<i class="icon solid fa-cube"></i> 3D Board View
 										</button>
 										<a href="writeup.html?project=bspd" class="project-btn secondary" id="btn-writeup-bspd">
 											<i class="icon solid fa-book-open"></i> Writeup
@@ -135,38 +94,20 @@
 
 							<!-- Project 3: BSPD Relay -->
 							<div class="project-card" id="project-card-3">
-								<div class="project-card-media modal-trigger" data-modal="modal-3d-relay" title="Click to view interactive 3D model & renders">
+								<div class="project-card-media">
 									<span class="project-card-media-badge"><i class="icon solid fa-layer-group"></i> Top View</span>
 									<img src="assets/PCB3d_Models/Relay_Top.png" alt="BSPD Relay Top View Render" />
-									<span class="project-card-media-overlay"><i class="icon solid fa-cube"></i> View 3D / CAD</span>
 								</div>
 								<div class="project-card-body">
 									<div class="project-card-top">
-										<div class="project-card-header">
-											<div class="project-card-icon" style="color: #facc15;">
-												<i class="icon solid fa-bolt"></i>
-											</div>
-											<span class="project-card-badge badge-power">Power &amp; SSR</span>
-										</div>
 										<h3>BSPD Relay</h3>
 										<p class="project-card-desc">
 											BSPD Relay is a custom PCB designed to interface with BSPD to switch off the necessary vehicle shutdown lines. It includes a custom bi-directional MOSFET Solid State Relay (SSR) with trace sizing to handle up to 7A continuous current.
 										</p>
-										<div class="project-card-tech">
-											<span class="tech-badge">Altium Designer</span>
-											<span class="tech-badge">High Current (7A)</span>
-											<span class="tech-badge">Bi-Directional MOSFETs</span>
-											<span class="tech-badge">Solid State Relay (SSR)</span>
-											<span class="tech-badge">Thermal Management</span>
-											<span class="tech-badge">Galvanic Isolation</span>
-										</div>
 									</div>
 									<div class="project-card-actions">
 										<button class="project-btn modal-trigger" data-modal="modal-schematic-relay" id="btn-schematic-relay">
 											<i class="icon solid fa-file-pdf"></i> Schematic
-										</button>
-										<button class="project-btn btn-3d modal-trigger" data-modal="modal-3d-relay" id="btn-3d-relay">
-											<i class="icon solid fa-cube"></i> 3D Board View
 										</button>
 										<a href="writeup.html?project=relay" class="project-btn secondary" id="btn-writeup-relay">
 											<i class="icon solid fa-book-open"></i> Writeup
@@ -188,7 +129,7 @@
 				</div>
 
 			<!-- ==========================================================================
-			     MODALS: SCHEMATICS, 3D VIEWS, AND WRITEUPS
+			     MODALS: SCHEMATICS
 			     ========================================================================== -->
 
 			<!-- 1. Digital Board Schematic Modal -->
@@ -222,141 +163,6 @@
 				</div>
 			</div>
 
-			<!-- 1. Digital Board 3D CAD Modal -->
-			<div class="ee-modal-backdrop" id="modal-3d-digital">
-				<div class="ee-modal modal-large" style="max-width: 1240px; height: 90vh;">
-					<div class="ee-modal-header">
-						<div class="ee-modal-header-left">
-							<span class="project-card-badge badge-daq">Digital Board</span>
-							<h3 class="ee-modal-title">3D Board &amp; Hardware Views</h3>
-						</div>
-						<div style="display: flex; align-items: center; gap: 0.6em;">
-						</div>
-					</div>
-					<div class="ee-modal-body">
-						<div class="cad-viewer-container">
-							<div class="cad-stage-wrapper">
-								<div class="cad-stage-toolbar">
-									<!-- View Tabs -->
-									<div class="cad-view-tabs">
-										<button class="cad-view-tab active tab-daq" data-target="pane-3d-digital" data-controls="ctrls-digital">
-											<i class="icon solid fa-cube"></i> 3D Interactive
-										</button>
-										<button class="cad-view-tab tab-daq" data-target="pane-top-digital" data-controls="ctrls-digital">
-											<i class="icon solid fa-image"></i> Top View
-										</button>
-										<button class="cad-view-tab tab-daq" data-target="pane-bot-digital" data-controls="ctrls-digital">
-											<i class="icon solid fa-layer-group"></i> Bottom View
-										</button>
-									</div>
-									<!-- 3D Camera Controls -->
-									<div class="cad-stage-controls" id="ctrls-digital">
-										<button class="mv-ctrl-btn active btn-rotate-toggle" data-mv="mv-digital" title="Toggle Auto Rotation">
-											<i class="icon solid fa-sync-alt"></i> Auto Rotate
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-digital" data-orbit="45deg 55deg 105%" title="Isometric View">
-											<i class="icon solid fa-cube"></i> Iso
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-digital" data-orbit="0deg 0deg 105%" title="Top Down View">
-											<i class="icon solid fa-arrow-down"></i> Top
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-digital" data-orbit="0deg 180deg 105%" title="Bottom View">
-											<i class="icon solid fa-arrow-up"></i> Bottom
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-digital" data-reset title="Reset Camera View">
-											<i class="icon solid fa-compress-arrows-alt"></i> Reset
-										</button>
-									</div>
-								</div>
-								<div class="cad-stage-body" id="stage-3d-digital">
-									<!-- 1. 3D WebGL Pane (Default Active) -->
-									<div class="cad-stage-pane active" id="pane-3d-digital">
-										<model-viewer
-											src="assets/3d/digital_glb.glb"
-											alt="Digital Board 3D Interactive Model"
-											auto-rotate
-											rotation-per-second="18deg"
-											camera-controls
-											touch-action="pan-y"
-											shadow-intensity="1.2"
-											shadow-softness="0.8"
-											exposure="1.05"
-											camera-orbit="45deg 60deg auto"
-											min-camera-orbit="auto auto 5%"
-											max-camera-orbit="auto auto 500%"
-											interaction-prompt="auto"
-											class="cad-model-viewer"
-											id="mv-digital"
-										>
-											<div class="mv-progress-bar" slot="progress-bar">
-												<div class="mv-update-bar"></div>
-											</div>
-										</model-viewer>
-									</div>
-									<!-- 2. Top View PNG Pane -->
-									<div class="cad-stage-pane" id="pane-top-digital">
-										<div class="cad-image-frame">
-											<img src="assets/PCB3d_Models/Digital_TopView.png" alt="Digital Board 3D Top View Render" />
-											<a href="assets/PCB3d_Models/Digital_TopView.png" target="_blank" class="cad-image-overlay-btn">
-												<i class="icon solid fa-external-link-alt"></i> View Full Resolution
-											</a>
-										</div>
-									</div>
-									<!-- 3. Bottom View PNG Pane -->
-									<div class="cad-stage-pane" id="pane-bot-digital">
-										<div class="cad-image-frame">
-											<img src="assets/PCB3d_Models/Digital_BotView.png" alt="Digital Board 3D Bottom View Render" />
-											<a href="assets/PCB3d_Models/Digital_BotView.png" target="_blank" class="cad-image-overlay-btn">
-												<i class="icon solid fa-external-link-alt"></i> View Full Resolution
-											</a>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="cad-info-panel">
-								<div>
-									<h4 style="color: #ffffff; font-size: 1.1em; margin-bottom: 0.4em;">Digital Board 3D Hardware</h4>
-									<p style="font-size: 0.88em; color: #94a3b8; line-height: 1.6em; margin-bottom: 0.8em;">
-										Explore the interactive 3D WebGL model or switch between high-definition Altium Top and Bottom layer renders.
-									</p>
-									<!-- Quick View Switcher Thumbnails -->
-									<div style="margin-bottom: 0.8em;">
-										<span style="font-size: 0.78em; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Quick View Switcher:</span>
-										<div class="cad-thumb-grid">
-											<div class="cad-thumb-btn active" data-target="pane-3d-digital">
-												<div style="height: 64px; display: flex; align-items: center; justify-content: center; background: #1e293b; width: 100%; border-radius: 2px;">
-													<i class="icon solid fa-cube" style="font-size: 1.8em; color: #38bdf8;"></i>
-												</div>
-												<span class="cad-thumb-label">3D Interactive</span>
-											</div>
-											<div class="cad-thumb-btn" data-target="pane-top-digital">
-												<img src="assets/PCB3d_Models/Digital_TopView.png" alt="Top View Thumbnail" />
-												<span class="cad-thumb-label">Top View</span>
-											</div>
-											<div class="cad-thumb-btn" data-target="pane-bot-digital" style="grid-column: span 2;">
-												<img src="assets/PCB3d_Models/Digital_BotView.png" alt="Bottom View Thumbnail" style="height: 52px;" />
-												<span class="cad-thumb-label">Bottom View</span>
-											</div>
-										</div>
-									</div>
-									<div class="cad-instructions-box" style="border-color: rgba(56, 189, 248, 0.35); background: rgba(15, 23, 42, 0.7);">
-										<h5 style="color: #38bdf8;"><i class="icon solid fa-mouse-pointer"></i> 3D Navigation Controls:</h5>
-										<ul style="margin: 0; padding-left: 1.2em; color: #cbd5e1; font-size: 0.88em; line-height: 1.5em;">
-											<li><strong>Rotate:</strong> Click &amp; drag / 1-finger swipe</li>
-											<li><strong>Pan:</strong> Right-click &amp; drag / 2-finger drag</li>
-											<li><strong>Zoom:</strong> Scroll wheel / pinch</li>
-										</ul>
-									</div>
-								</div>
-								<div style="display: flex; flex-direction: column; gap: 0.5em;">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-
-
 			<!-- 2. BSPD Schematic Modal (Direct Original PDF Viewer) -->
 			<div class="ee-modal-backdrop" id="modal-schematic-bspd">
 				<div class="ee-modal modal-large" style="max-width: 1240px; height: 90vh;">
@@ -389,130 +195,6 @@
 				</div>
 			</div>
 
-			<!-- 2. BSPD 3D CAD Modal -->
-			<div class="ee-modal-backdrop" id="modal-3d-bspd">
-				<div class="ee-modal modal-large" style="max-width: 1240px; height: 90vh;">
-					<div class="ee-modal-header">
-						<div class="ee-modal-header-left">
-							<span class="project-card-badge badge-safety">BSPD</span>
-							<h3 class="ee-modal-title">3D Board &amp; Hardware Views</h3>
-						</div>
-					</div>
-					<div class="ee-modal-body">
-						<div class="cad-viewer-container">
-							<div class="cad-stage-wrapper">
-								<div class="cad-stage-toolbar">
-									<!-- View Tabs -->
-									<div class="cad-view-tabs">
-										<button class="cad-view-tab active tab-safety" data-target="pane-3d-bspd" data-controls="ctrls-bspd">
-											<i class="icon solid fa-cube"></i> 3D Interactive
-										</button>
-										<button class="cad-view-tab tab-safety" data-target="pane-top-bspd" data-controls="ctrls-bspd">
-											<i class="icon solid fa-image"></i> Top View
-										</button>
-									</div>
-									<!-- 3D Camera Controls -->
-									<div class="cad-stage-controls" id="ctrls-bspd">
-										<button class="mv-ctrl-btn active btn-rotate-toggle" data-mv="mv-bspd" title="Toggle Auto Rotation">
-											<i class="icon solid fa-sync-alt"></i> Auto Rotate
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-bspd" data-orbit="45deg 55deg 105%" title="Isometric View">
-											<i class="icon solid fa-cube"></i> Iso
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-bspd" data-orbit="0deg 0deg 105%" title="Top Down View">
-											<i class="icon solid fa-arrow-down"></i> Top
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-bspd" data-orbit="0deg 180deg 105%" title="Bottom View">
-											<i class="icon solid fa-arrow-up"></i> Bottom
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-bspd" data-reset title="Reset Camera View">
-											<i class="icon solid fa-compress-arrows-alt"></i> Reset
-										</button>
-									</div>
-								</div>
-								<div class="cad-stage-body" id="stage-3d-bspd">
-									<!-- 1. 3D WebGL Pane -->
-									<div class="cad-stage-pane active" id="pane-3d-bspd">
-										<model-viewer
-											src="assets/3d/BSPD_glb.glb"
-											alt="BSPD 3D Interactive Model"
-											auto-rotate
-											rotation-per-second="18deg"
-											camera-controls
-											touch-action="pan-y"
-											shadow-intensity="1.2"
-											shadow-softness="0.8"
-											exposure="1.05"
-											camera-orbit="45deg 60deg auto"
-											min-camera-orbit="auto auto 5%"
-											max-camera-orbit="auto auto 500%"
-											interaction-prompt="auto"
-											class="cad-model-viewer"
-											id="mv-bspd"
-										>
-											<div class="mv-progress-bar" slot="progress-bar">
-												<div class="mv-update-bar"></div>
-											</div>
-										</model-viewer>
-									</div>
-									<!-- 2. Top View PNG Pane -->
-									<div class="cad-stage-pane" id="pane-top-bspd">
-										<div class="cad-image-frame">
-											<img src="assets/PCB3d_Models/BSPD_TopView.png" alt="BSPD 3D Top View Render" />
-											<a href="assets/PCB3d_Models/BSPD_TopView.png" target="_blank" class="cad-image-overlay-btn">
-												<i class="icon solid fa-external-link-alt"></i> View Full Resolution
-											</a>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="cad-info-panel">
-								<div>
-									<h4 style="color: #ffffff; font-size: 1.1em; margin-bottom: 0.4em;">BSPD Safety Circuit 3D</h4>
-									<p style="font-size: 0.88em; color: #94a3b8; line-height: 1.6em; margin-bottom: 0.8em;">
-										Compact 2-layer safety PCB designed for vehicle harness integration with TE automotive header and discrete analog timing ICs.
-									</p>
-									<!-- Quick View Switcher Thumbnails -->
-									<div style="margin-bottom: 0.8em;">
-										<span style="font-size: 0.78em; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Quick View Switcher:</span>
-										<div class="cad-thumb-grid">
-											<div class="cad-thumb-btn active" data-target="pane-3d-bspd">
-												<div style="height: 64px; display: flex; align-items: center; justify-content: center; background: #1e293b; width: 100%; border-radius: 2px;">
-													<i class="icon solid fa-cube" style="font-size: 1.8em; color: #fb7185;"></i>
-												</div>
-												<span class="cad-thumb-label">3D Interactive</span>
-											</div>
-											<div class="cad-thumb-btn" data-target="pane-top-bspd">
-												<img src="assets/PCB3d_Models/BSPD_TopView.png" alt="Top View Thumbnail" />
-												<span class="cad-thumb-label">Top View</span>
-											</div>
-										</div>
-									</div>
-									<div class="cad-instructions-box" style="border-color: rgba(251, 113, 133, 0.35); background: rgba(15, 23, 42, 0.7);">
-										<h5 style="color: #fb7185;"><i class="icon solid fa-mouse-pointer"></i> 3D Navigation Controls:</h5>
-										<ul style="margin: 0; padding-left: 1.2em; color: #cbd5e1; font-size: 0.88em; line-height: 1.5em;">
-											<li><strong>Rotate:</strong> Click &amp; drag / 1-finger swipe</li>
-											<li><strong>Pan:</strong> Right-click &amp; drag / 2-finger drag</li>
-											<li><strong>Zoom:</strong> Scroll wheel / pinch</li>
-										</ul>
-									</div>
-								</div>
-								<div style="display: flex; flex-direction: column; gap: 0.5em;">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-
-
-
-
-
-
-
-
-
 			<!-- 3. BSPD Relay Schematic Modal -->
 			<div class="ee-modal-backdrop" id="modal-schematic-relay">
 				<div class="ee-modal modal-large" style="max-width: 1240px; height: 90vh;">
@@ -543,125 +225,6 @@
 					</div>
 				</div>
 			</div>
-
-			<!-- 3. BSPD Relay 3D CAD Modal -->
-			<div class="ee-modal-backdrop" id="modal-3d-relay">
-				<div class="ee-modal modal-large" style="max-width: 1240px; height: 90vh;">
-					<div class="ee-modal-header">
-						<div class="ee-modal-header-left">
-							<span class="project-card-badge badge-power">BSPD Relay</span>
-							<h3 class="ee-modal-title">3D Board &amp; Hardware Views</h3>
-						</div>
-						<div style="display: flex; align-items: center; gap: 0.6em;">
-						</div>
-					</div>
-					<div class="ee-modal-body">
-						<div class="cad-viewer-container">
-							<div class="cad-stage-wrapper">
-								<div class="cad-stage-toolbar">
-									<!-- View Tabs -->
-									<div class="cad-view-tabs">
-										<button class="cad-view-tab active tab-power" data-target="pane-3d-relay" data-controls="ctrls-relay">
-											<i class="icon solid fa-cube"></i> 3D Interactive
-										</button>
-										<button class="cad-view-tab tab-power" data-target="pane-top-relay" data-controls="ctrls-relay">
-											<i class="icon solid fa-image"></i> Top View
-										</button>
-									</div>
-									<!-- 3D Camera Controls -->
-									<div class="cad-stage-controls" id="ctrls-relay">
-										<button class="mv-ctrl-btn active btn-rotate-toggle" data-mv="mv-relay" title="Toggle Auto Rotation">
-											<i class="icon solid fa-sync-alt"></i> Auto Rotate
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-relay" data-orbit="45deg 55deg 105%" title="Isometric View">
-											<i class="icon solid fa-cube"></i> Iso
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-relay" data-orbit="0deg 0deg 105%" title="Top Down View">
-											<i class="icon solid fa-arrow-down"></i> Top
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-relay" data-orbit="0deg 180deg 105%" title="Bottom View">
-											<i class="icon solid fa-arrow-up"></i> Bottom
-										</button>
-										<button class="mv-ctrl-btn" data-mv="mv-relay" data-reset title="Reset Camera View">
-											<i class="icon solid fa-compress-arrows-alt"></i> Reset
-										</button>
-									</div>
-								</div>
-								<div class="cad-stage-body" id="stage-3d-relay">
-									<!-- 1. 3D WebGL Pane -->
-									<div class="cad-stage-pane active" id="pane-3d-relay">
-										<model-viewer
-											src="assets/3d/relay_glb.glb"
-											alt="BSPD Relay 3D Interactive Model"
-											auto-rotate
-											rotation-per-second="18deg"
-											camera-controls
-											touch-action="pan-y"
-											shadow-intensity="1.2"
-											shadow-softness="0.8"
-											exposure="1.05"
-											camera-orbit="45deg 60deg auto"
-											min-camera-orbit="auto auto 5%"
-											max-camera-orbit="auto auto 500%"
-											interaction-prompt="auto"
-											class="cad-model-viewer"
-											id="mv-relay"
-										>
-											<div class="mv-progress-bar" slot="progress-bar">
-												<div class="mv-update-bar"></div>
-											</div>
-										</model-viewer>
-									</div>
-									<!-- 2. Top View PNG Pane -->
-									<div class="cad-stage-pane" id="pane-top-relay">
-										<div class="cad-image-frame">
-											<img src="assets/PCB3d_Models/Relay_Top.png" alt="BSPD Relay 3D Top View Render" />
-											<a href="assets/PCB3d_Models/Relay_Top.png" target="_blank" class="cad-image-overlay-btn">
-												<i class="icon solid fa-external-link-alt"></i> View Full Resolution
-											</a>
-										</div>
-									</div>
-								</div>
-							</div>
-							<div class="cad-info-panel">
-								<div>
-									<h4 style="color: #ffffff; font-size: 1.1em; margin-bottom: 0.4em;">BSPD Relay 3D Power Stage</h4>
-									<p style="font-size: 0.88em; color: #94a3b8; line-height: 1.6em; margin-bottom: 0.8em;">
-										Bi-directional power MOSFET Solid State Relay (SSR) engineered for 7A continuous current handling with optimized copper thermal dissipation.
-									</p>
-									<!-- Quick View Switcher Thumbnails -->
-									<div style="margin-bottom: 0.8em;">
-										<span style="font-size: 0.78em; color: #94a3b8; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Quick View Switcher:</span>
-										<div class="cad-thumb-grid">
-											<div class="cad-thumb-btn active" data-target="pane-3d-relay">
-												<div style="height: 64px; display: flex; align-items: center; justify-content: center; background: #1e293b; width: 100%; border-radius: 2px;">
-													<i class="icon solid fa-cube" style="font-size: 1.8em; color: #facc15;"></i>
-												</div>
-												<span class="cad-thumb-label">3D Interactive</span>
-											</div>
-											<div class="cad-thumb-btn" data-target="pane-top-relay">
-												<img src="assets/PCB3d_Models/Relay_Top.png" alt="Top View Thumbnail" />
-												<span class="cad-thumb-label">Top View</span>
-											</div>
-										</div>
-									</div>
-									<div class="cad-instructions-box" style="border-color: rgba(250, 204, 21, 0.35); background: rgba(15, 23, 42, 0.7);">
-										<h5 style="color: #facc15;"><i class="icon solid fa-mouse-pointer"></i> 3D Navigation Controls:</h5>
-										<ul style="margin: 0; padding-left: 1.2em; color: #cbd5e1; font-size: 0.88em; line-height: 1.5em;">
-											<li><strong>Rotate:</strong> Click &amp; drag / 1-finger swipe</li>
-											<li><strong>Pan:</strong> Right-click &amp; drag / 2-finger drag</li>
-											<li><strong>Zoom:</strong> Scroll wheel / pinch</li>
-										</ul>
-									</div>
-								</div>
-								<div style="display: flex; flex-direction: column; gap: 0.5em;">
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-
 
 			<!-- Footer -->
 				<div id="footer">
@@ -740,98 +303,6 @@
 								closeModal(openModal);
 							}
 						}
-					});
-
-					// --- 3D / 2D Stage View Tab Switcher & Thumbnails ---
-					function switchCadView(targetPaneId, contextModal) {
-						if (!contextModal) return;
-						// Switch active pane
-						contextModal.querySelectorAll('.cad-stage-pane').forEach(function(pane) {
-							if (pane.id === targetPaneId) {
-								pane.classList.add('active');
-							} else {
-								pane.classList.remove('active');
-							}
-						});
-						// Switch active tab
-						contextModal.querySelectorAll('.cad-view-tab').forEach(function(tab) {
-							if (tab.getAttribute('data-target') === targetPaneId) {
-								tab.classList.add('active');
-							} else {
-								tab.classList.remove('active');
-							}
-						});
-						// Switch active thumbnail
-						contextModal.querySelectorAll('.cad-thumb-btn').forEach(function(thumb) {
-							if (thumb.getAttribute('data-target') === targetPaneId) {
-								thumb.classList.add('active');
-							} else {
-								thumb.classList.remove('active');
-							}
-						});
-						// Show/hide 3D camera controls
-						var is3D = targetPaneId.indexOf('3d') !== -1;
-						contextModal.querySelectorAll('.cad-stage-controls').forEach(function(ctrls) {
-							ctrls.style.display = is3D ? 'flex' : 'none';
-						});
-					}
-
-					document.querySelectorAll('.cad-view-tab').forEach(function(tab) {
-						tab.addEventListener('click', function() {
-							var targetPaneId = this.getAttribute('data-target');
-							var contextModal = this.closest('.ee-modal');
-							switchCadView(targetPaneId, contextModal);
-						});
-					});
-
-					document.querySelectorAll('.cad-thumb-btn').forEach(function(thumb) {
-						thumb.addEventListener('click', function() {
-							var targetPaneId = this.getAttribute('data-target');
-							var contextModal = this.closest('.ee-modal');
-							switchCadView(targetPaneId, contextModal);
-						});
-					});
-
-					// --- 3D Model Viewer Controls ---
-					// Auto Rotate Toggle for all models
-					document.querySelectorAll('.btn-rotate-toggle').forEach(function(btn) {
-						btn.addEventListener('click', function() {
-							var mvId = this.getAttribute('data-mv');
-							var mv = document.getElementById(mvId);
-							if (mv) {
-								mv.autoRotate = !mv.autoRotate;
-								if (mv.autoRotate) {
-									btn.classList.add('active');
-								} else {
-									btn.classList.remove('active');
-								}
-							}
-						});
-					});
-
-					// Preset Orbit Views (Isometric, Top, Bottom)
-					document.querySelectorAll('.mv-ctrl-btn[data-orbit]').forEach(function(btn) {
-						btn.addEventListener('click', function() {
-							var mvId = this.getAttribute('data-mv');
-							var orbit = this.getAttribute('data-orbit');
-							var mv = document.getElementById(mvId);
-							if (mv && orbit) {
-								mv.cameraOrbit = orbit;
-							}
-						});
-					});
-
-					// Reset Camera
-					document.querySelectorAll('.mv-ctrl-btn[data-reset]').forEach(function(btn) {
-						btn.addEventListener('click', function() {
-							var mvId = this.getAttribute('data-mv');
-							var mv = document.getElementById(mvId);
-							if (mv) {
-								mv.cameraOrbit = '45deg 60deg auto';
-								mv.cameraTarget = 'auto auto auto';
-								mv.fieldOfView = 'auto';
-							}
-						});
 					});
 				})();
 			</script>

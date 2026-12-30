@@ -5,7 +5,6 @@ project: relay
 badge: Power & SSR
 badgeClass: badge-power
 schematic: assets/docs/bspd-relay-schematic.pdf
-model3d: projects.html#project-card-3
 topView: assets/PCB3d_Models/Relay_Top.png
 date: July 2026 - Present
 tech:
