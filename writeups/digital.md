@@ -6,7 +6,7 @@ badge: DAQ & High-Speed
 badgeClass: badge-daq
 schematic: assets/docs/digital-board-schematic.pdf
 topView: assets/PCB3d_Models/Digital_TopView.png
-date: May 2026 - Present
+date: May 2026 - Oct 2026
 tech:
   - Altium Designer
   - STM32H5 MCU (Arm Cortex-M33)

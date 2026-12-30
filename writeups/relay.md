@@ -6,7 +6,7 @@ badge: Power & SSR
 badgeClass: badge-power
 schematic: assets/docs/bspd-relay-schematic.pdf
 topView: assets/PCB3d_Models/Relay_Top.png
-date: July 2026 - Present
+date: July 2026 - Oct 2026
 tech:
   - Altium Designer
   - High Current (7A Continuous)
