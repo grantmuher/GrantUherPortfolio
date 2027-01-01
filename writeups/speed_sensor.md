@@ -64,3 +64,13 @@ This next trade is for doing a 1x2 or 1x1 patch antenna array. Going any larger 
 * **1x1:** No feed network is required so elimates losses any losses due to the network; however, this comes with lower peak gain and a wider radiation beamwidth, which would reduce maximum detection range and pick up more wide angle clutter. 
 
 Decision: 1x1 antenna. Because this is a Rev 1 prototype, starting with a single patch establishes a baseline to characterize whether it can meet REQ-01 (2–5m detection) before introducing feed network complexity. It also keeps the layout, impedance matching, and testing workflow simpler as a first-pass learning design.
+
+## The Patch Antenna
+
+The only trade here to do is with doing either an inset feed or a quarterwave transform. 
+
+* **Inset Feed:** Minimizes board footprint (no extra quarterwavelength feed length) and avoids extra feedline insertion loss on FR-4. Impedance matching is straightforward by adjusting the inset depth, though changing the notch slightly shifts resonant frequency and requires iterative tuning. The main drawbacks are tight manufacturing tolerances in the cutouts, and fringing effects at the notch.
+
+* **Quarterwave:** Preserves the full patch geometry for a cleaner radiation pattern, and decouples resonant frequency tuning from impedance matching. The trade-offs are an extra quarterwavelength of board length, minor added feedline loss on FR-4, and the need to tune both width and length. 
+
+Decision: **Inset Feed** is a simpler method and provides less dielectric loss and potential for manufacturering tolerances to shift from simulation. 
