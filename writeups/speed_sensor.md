@@ -42,3 +42,25 @@ Assuming straight-on travel (so cos(0) = 1) and a non-overlapping 30 Hz processi
 | **24.125 GHz** | 321.7 – 2412.5 Hz | 10.72 | 0.19 m/s | ~3.0 mm | Loss tangent on FR-4 would be too great, so can't meet REQ-03 |
 
 **Decision:** **5.8 GHz** sits at a good middle ground within constraints to be doable on FR-4. It provides enough resolution to stay within the 2 m/s accuracy within the desired range. 
+
+
+### RX & TX Antenna Setup
+The next trade was deciding between using an Antenna for TX and one for RX or having a single antenna and using a circulator or coupler to isolate RX & TX. Because the Doppler shift at 5.8 GHz is only 77.3–580 Hz, the return signal sits far too close to the carrier to separate with an RF filter.
+
+* **Single Antenna + Circulator:** At 5.8 GHz, finding a circulator to meet REQ-03 would constrain later components too much when other options have no added cost (around $15-20 for a suitable circulator)
+
+* **Single Antenna + Hybrid Coupler:** Can be printed directly in PCB copper for $0 while keeping the layout compact. It also has a 6db loss with 3db on TX and 3db on RX due to the splitting. It also has limited islation. 
+
+* **Separate TX & RX Antennas:** Doubles the antenna area on the PCB, but adds zero BOM cost, avoids coupler/circulator insertion losses, and makes it much easier to hit 25–35+ dB of TX-to-RX isolation simply through physical spacing and orientation.
+
+**Decision:** **Separate TX and RX patch antennas** are the best fit. At 5.8 GHz the patches are small enough (~12 mm) that placing two still keeps the PCB well within JLC manufacturing tolerances without extra cost, while giving significantly better TX-RX isolation.
+
+### Antenna Array Size 
+
+This next trade is for doing a 1x2 or 1x1 patch antenna array. Going any larger at this frequnecy becomes a lot harder to keep within JLC manufacturing sizes without added cost.
+
+* **1x2:** Theoretically, according to the gain equation (G = (4 * pi * Ae) / (lambda^2) ), if we double the effective capture area (Ae) it should yield twice the linear power density or 3db. However, adding this would require designing a feed network, which would add more losses (due to dielectirc and conduction)
+
+* **1x1:** No feed network is required so elimates losses any losses due to the network; however, this comes with lower peak gain and a wider radiation beamwidth, which would reduce maximum detection range and pick up more wide angle clutter. 
+
+Decision: 1x1 antenna. Because this is a Rev 1 prototype, starting with a single patch establishes a baseline to characterize whether it can meet REQ-01 (2–5m detection) before introducing feed network complexity. It also keeps the layout, impedance matching, and testing workflow simpler as a first-pass learning design.
